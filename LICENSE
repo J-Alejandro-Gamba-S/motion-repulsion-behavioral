@@ -1,0 +1,13 @@
+Original software in code/ and tests/ (including model specifications) is
+licensed under the MIT License in MIT.txt. This excludes image assets.
+The copyright notice refers to the respective software copyright holders.
+
+The authors' original data in data/, figures in figures/ and code/figures/assets/,
+materials in materials/, supplementary content in supplementary/, and research
+documentation are licensed under Creative Commons Attribution 4.0 International.
+See CC-BY-4.0.txt and https://creativecommons.org/licenses/by/4.0/.
+
+Credit Alejandro Gamba and Brian Odegaard, identify the work and source,
+retain applicable notices, link to the license and indicate any changes.
+Neither grant covers third-party content or external dependencies. Their
+respective terms apply. No third-party estimator or library is bundled.

@@ -1,0 +1,206 @@
+{
+  "CL_abs": {
+    "path": "CL_abs.csv",
+    "factors": {
+      "participant_new": null,
+      "Experiment": [
+        "1-property",
+        "2-properties",
+        "3-properties",
+        "4-properties"
+      ],
+      "AbsoluteAngle": [
+        "30",
+        "60",
+        "90"
+      ]
+    }
+  },
+  "CL_precision": {
+    "path": "CL_precision.csv",
+    "factors": {
+      "participant_new": null,
+      "Experiment": [
+        "1-property",
+        "2-properties",
+        "3-properties",
+        "4-properties"
+      ],
+      "signed_angle": [
+        "-90",
+        "-60",
+        "-30",
+        "30",
+        "60",
+        "90"
+      ]
+    }
+  },
+  "ATM_Experiment": {
+    "path": "ATM_Experiment.csv",
+    "factors": {
+      "participant": null,
+      "Experiment": [
+        "65-congruent",
+        "80-congruent"
+      ],
+      "signed_angle": [
+        "-90",
+        "-60",
+        "-30",
+        "30",
+        "60",
+        "90"
+      ]
+    }
+  },
+  "ATM_Validity": {
+    "path": "ATM_Validity.csv",
+    "factors": {
+      "participant": null,
+      "Validity": [
+        "invalid",
+        "valid"
+      ],
+      "signed_angle": [
+        "-90",
+        "-60",
+        "-30",
+        "30",
+        "60",
+        "90"
+      ]
+    }
+  },
+  "ATM_attention": {
+    "path": "ATM_attention.csv",
+    "factors": {
+      "participant": null,
+      "Experiment": [
+        "65-congruent",
+        "80-congruent"
+      ],
+      "Validity": [
+        "invalid",
+        "valid"
+      ],
+      "signed_angle": [
+        "-90",
+        "-60",
+        "-30",
+        "30",
+        "60",
+        "90"
+      ],
+      "PostattQ_resp": [
+        "cued",
+        "multiple"
+      ]
+    }
+  },
+  "ATM_property_cued": {
+    "path": "ATM_property_cued.csv",
+    "factors": {
+      "participant": null,
+      "Category": [
+        "density",
+        "orientation",
+        "speed"
+      ],
+      "Validity": [
+        "invalid",
+        "valid"
+      ],
+      "signed_angle": [
+        "-90",
+        "-60",
+        "-30",
+        "30",
+        "60",
+        "90"
+      ]
+    }
+  },
+  "ATM_property_all": {
+    "path": "ATM_property_all.csv",
+    "factors": {
+      "participant": null,
+      "Category": [
+        "density",
+        "orientation",
+        "speed"
+      ],
+      "Validity": [
+        "invalid",
+        "valid"
+      ],
+      "signed_angle": [
+        "-90",
+        "-60",
+        "-30",
+        "30",
+        "60",
+        "90"
+      ]
+    }
+  },
+  "ATM_accuracy": {
+    "path": "ATM_accuracy.csv",
+    "factors": {
+      "participant": null,
+      "Experiment": [
+        "65-congruent",
+        "80-congruent"
+      ],
+      "Validity": [
+        "invalid",
+        "valid"
+      ]
+    }
+  },
+  "combined_decomposition": {
+    "path": "combined_decomposition.csv",
+    "factors": {
+      "participant_combined": null,
+      "Side": [
+        "negative",
+        "positive"
+      ],
+      "AbsoluteAngle": [
+        "30",
+        "60",
+        "90"
+      ]
+    }
+  },
+  "combined_sides": {
+    "path": "combined_sides.csv",
+    "factors": {
+      "participant_combined": null,
+      "Side": [
+        "negative",
+        "positive"
+      ],
+      "AbsoluteAngle": [
+        "30",
+        "60",
+        "90"
+      ]
+    }
+  },
+  "no1_decomposition": {
+    "path": "no1_decomposition.csv",
+    "factors": {
+      "participant_combined": null,
+      "Side": [
+        "negative",
+        "positive"
+      ],
+      "AbsoluteAngle": [
+        "30",
+        "60",
+        "90"
+      ]
+    }
+  }
+}

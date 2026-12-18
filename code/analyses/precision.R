@@ -1,0 +1,13 @@
+library(lmerTest)
+library(emmeans)
+res <- list()
+an <- function(m) as.data.frame(anova(m,type=3))
+p <- read.csv("outputs/combined_precision_sides.csv")
+p$Side <- factor(p$side, levels=c("negative","positive")); p$AbsoluteAngle <- factor(p$abs, levels=c(30,60,90))
+options(contrasts=c("contr.sum","contr.poly"))
+m <- lmer(error_sd ~ Side*AbsoluteAngle + (1|participant_combined), data=p, REML=TRUE)
+ce <- contrast(emmeans(m, ~Side|AbsoluteAngle), method="revpairwise", adjust="none")
+res$precision_laterality <- list(nobs=nobs(m), anova_sum=an(m), side_holm=as.data.frame(test(ce, by=NULL, adjust="holm")))
+
+write.csv(res$precision_laterality$anova_sum,"outputs/S4_precision.csv")
+write.csv(res$precision_laterality$side_holm,"outputs/S4_contrasts.csv")

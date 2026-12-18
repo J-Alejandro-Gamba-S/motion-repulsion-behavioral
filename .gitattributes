@@ -1,0 +1,2 @@
+# Preserve the bytes covered by MANIFEST.sha256 across platforms.
+* -text

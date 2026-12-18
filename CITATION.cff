@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the authors and the version used. See LICENSE for material-specific terms."
+title: "Characterizing Motion Repulsion: Consistency Across Cognitive Demands, Directional Asymmetries, and Response Distributions"
+type: software
+authors:
+  - family-names: Gamba
+    given-names: Alejandro
+  - family-names: Odegaard
+    given-names: Brian
